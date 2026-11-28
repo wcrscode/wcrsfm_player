@@ -1,3 +1,11 @@
+- key: /Cultural_Popcorn/cultural-popcorn-447-ups-and-downs/
+  name: 'Cultural Popcorn #447 - Ups and Downs'
+  url: https://www.mixcloud.com/Cultural_Popcorn/cultural-popcorn-447-ups-and-downs/
+  image: /assets/shows/cultural_popcorn-cultural-popcorn-447-ups-and-downs.jpg
+  description: 'English Bob explores life’s Ups and Downs in music in this Cultural Popcorn Ep. #447. Get high and get down with music by The Stooges, Annabelle Chairlegs, Carol Cool, Dinah Washington, Ani Difranco, Deus, Jr. Thomas & The Volcanos, New Young Pony Club, Crumb, The New Pornographers, Sister Rosetta Tharpe, Patsy Cline, Eddie Cochran, The Tielman Brothers, The Moonglows, The Five Stairsteps, The Drifters, T.Rex, Matt Berry, Sharon Van Etten, Porridge Radio, Magnapop, Shy Boys, Kings of Leon, Adam Ant, The Jam, Althea & Donna, Blondie, Elvis Costello, The Rezillos, Titãs, United 8, M.V.P.''s, The Animals & Ronnie Hilton.'
+  created_time: '2026-11-28T08:00:47Z'
+  host: Cultural_Popcorn
+  account: Cultural_Popcorn
 - key: /Yesterdays_Wine/yesterdays-wine-classic-country-music-1950s-70s-052326-show-100-special-wcrs-fm/
   name: 'Yesterday''s Wine - Classic Country Music (1950s-70s) - 05/23/26 - Show #100 Special! - WCRS FM'
   url: https://www.mixcloud.com/Yesterdays_Wine/yesterdays-wine-classic-country-music-1950s-70s-052326-show-100-special-wcrs-fm/
@@ -17,14 +25,6 @@
   image: /assets/shows/everybody-knows-november-27-2026-love-songs.jpg
   description: Dr. Bob Fitrakis and Dan-o Dougan spin some of their favorite love songs.
   created_time: '2026-11-27T20:27:08Z'
-  host: WCRS LP-FM
-  account: wcrs
-- key: /wcrs/everybodyknows-november-27-2026-love-songs/
-  name: EverybodyKnows-November 27, 2026-Love Songs
-  url: https://www.mixcloud.com/wcrs/everybodyknows-november-27-2026-love-songs/
-  image: /assets/shows/everybodyknows-november-27-2026-love-songs.jpg
-  description: Dr. Bob Fitrakis and Dan-o Dougan spin some of their favorite love songs.
-  created_time: '2026-11-27T17:10:34Z'
   host: WCRS LP-FM
   account: wcrs
 - key: /beatreats/beatreats-ep79/
