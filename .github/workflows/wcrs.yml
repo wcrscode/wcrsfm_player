@@ -80,9 +80,19 @@ jobs:
           ls -la ~/.ssh/id_dh
           head -1 ~/.ssh/id_dh
           tail -1 ~/.ssh/id_dh
-          echo "--- ssh-keyscan $DH_HOST ---"
-          ssh-keyscan -H -T 10 "$DH_HOST" | tee -a ~/.ssh/known_hosts
-          test -s ~/.ssh/known_hosts || { echo "ssh-keyscan returned nothing"; exit 1; }
+          echo "--- ssh-keyscan $DH_HOST (with retries) ---"
+          # DreamHost shared hosts periodically run hot (load > 50) and can
+          # drop ssh-keyscan; retry a few times before failing the run.
+          for attempt in 1 2 3 4; do
+            ssh-keyscan -H -T 20 "$DH_HOST" | tee -a ~/.ssh/known_hosts
+            if [ -s ~/.ssh/known_hosts ]; then
+              echo "keyscan ok on attempt $attempt"
+              break
+            fi
+            echo "keyscan attempt $attempt returned nothing; retrying..."
+            sleep $((attempt * 5))
+          done
+          test -s ~/.ssh/known_hosts || { echo "ssh-keyscan returned nothing after 4 attempts"; exit 1; }
           echo "--- known_hosts line count: $(wc -l < ~/.ssh/known_hosts) ---"
 
       - name: Test SSH connection to DreamHost
