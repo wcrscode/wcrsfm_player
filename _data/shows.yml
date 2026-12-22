@@ -1,3 +1,19 @@
+- key: /wcrs/local-love-122026/
+  name: Local Love - 12/20/26
+  url: https://www.mixcloud.com/wcrs/local-love-122026/
+  image: /assets/shows/local-love-122026.jpg
+  description: ''
+  created_time: '2026-12-21T20:27:09Z'
+  host: WCRS LP-FM
+  account: wcrs
+- key: /wcrs/dawg-day-radio-122026/
+  name: Dawg Day Radio - 12/20/26
+  url: https://www.mixcloud.com/wcrs/dawg-day-radio-122026/
+  image: /assets/shows/dawg-day-radio-122026.jpg
+  description: ''
+  created_time: '2026-12-21T20:14:14Z'
+  host: WCRS LP-FM
+  account: wcrs
 - key: /wcrs/the-electric-age-with-john-horan-carry-on/
   name: The Electric Age with John Horan - CARRY ON
   url: https://www.mixcloud.com/wcrs/the-electric-age-with-john-horan-carry-on/
@@ -629,6 +645,14 @@
   created_time: '2026-11-17T16:23:54Z'
   host: WCRS LP-FM
   account: wcrs
+- key: /STARKISSRADIO/starkiss-radio-003-midwest-junglist-hq/
+  name: STAR✷KISS RADIO 003 - MIDWEST JUNGLIST (HQ)
+  url: https://www.mixcloud.com/STARKISSRADIO/starkiss-radio-003-midwest-junglist-hq/
+  image: /assets/shows/starkissradio-starkiss-radio-003-midwest-junglist-hq.jpg
+  description: "\U0001F3F3️‍⚧️\n\n--\nTRACKLIST:\nForfeit Frisbee / Major Mackrell - LET'S GET IT ON! \n\n\ndazegxd / gum.mp3 - Mania\n\n\nDanny Breaks - Step Off (Splash Remix)\n\n\nKid Lib - What Can I Do\n\n\n8-BeatsVGM - Street Fighter III: 3rd Strike - Killing Moon (Akuma's Stage) [Reconstructed Long Mix]\n\n\nKid Lib - Frostbite Safari\n\n\nDario Russo - Funky Forest\n\n\nPizza Hotline - Brutal Rush (Ambient Mix)\n\n\nEquinox - From Above (Breakage Remix)\n\n\nCongo Natty - Code Red ('94 Remix)\n\n\nJelly Diver - VS. WATERMELON WITCH\n\n\nSarah Wolfe & XD Project - Slam! Hop! Dash!"
+  created_time: '2026-11-17T15:33:23Z'
+  host: heartplusplus // STARKISSRADIO
+  account: STARKISSRADIO
 - key: /STARKISSRADIO/starkiss-radio-007-lost-in-the-dream/
   name: STAR✷KISS RADIO 007 - LOST IN THE DREAM
   url: https://www.mixcloud.com/STARKISSRADIO/starkiss-radio-007-lost-in-the-dream/
