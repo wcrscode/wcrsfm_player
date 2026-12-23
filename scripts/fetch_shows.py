@@ -42,6 +42,7 @@ USERS = [
     "Cultural_Popcorn",
     "irisberkeley",
     "STARKISSRADIO",
+    "synthpopnonstop",
 ]
 
 # Per-account title allowlist: for each listed account, only include shows

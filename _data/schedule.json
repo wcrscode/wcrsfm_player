@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-10-07T06:49:21",
+  "fetched_at": "2026-12-23T12:10:54",
   "days": {
     "MON": [
       {
@@ -527,14 +527,14 @@
         "program_slug": "night-plant"
       },
       {
-        "name": "Synthpop Nonstop",
-        "description": "Synthpop Nonstop is a beat-mixed, one-hour music show that features a diverse selection of classic and contemporary electronic and indie dance music with brisk, informational mic breaks.",
+        "name": "Indigenous in Music",
+        "description": "",
         "start": "05:00",
         "end": "06:00",
         "start_display": "5:00 am",
         "end_display": "6:00 am",
         "url": "",
-        "program_slug": "synthpop-nonstop"
+        "program_slug": "indigenous-in-music"
       },
       {
         "name": "Morning Meditation",
@@ -1243,24 +1243,24 @@
         "program_slug": ""
       },
       {
-        "name": "Indigenous in Music",
+        "name": "Cafe International",
         "description": "",
         "start": "17:00",
         "end": "18:00",
         "start_display": "5:00 pm",
         "end_display": "6:00 pm",
         "url": "",
-        "program_slug": "indigenous-in-music"
+        "program_slug": "cafe-international"
       },
       {
-        "name": "Cafe International",
-        "description": "",
+        "name": "Synthpop Nonstop",
+        "description": "Synthpop Nonstop is a beat-mixed, one-hour music show that features a diverse selection of classic and contemporary electronic and indie dance music with brisk, informational mic breaks.",
         "start": "18:00",
         "end": "19:00",
         "start_display": "6:00 pm",
         "end_display": "7:00 pm",
         "url": "",
-        "program_slug": "cafe-international"
+        "program_slug": "synthpop-nonstop"
       },
       {
         "name": "beaTreats",
@@ -1476,7 +1476,7 @@
       },
       {
         "name": "STAR\u2737KISS RADIO",
-        "description": "A PRODUCTION OF STAR KISS MAG - A 60 minute curated journey through unique sounds and styles featuring the best in underground electronic music.",
+        "description": "To get you through the night. <3",
         "start": "23:00",
         "end": "00:00",
         "start_display": "11:00 pm",
